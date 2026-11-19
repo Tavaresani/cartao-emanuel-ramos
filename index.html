@@ -19,7 +19,7 @@ header{position:relative;background:var(--navy);color:#FFFFFF;padding:36px 24px 
 header::before,header::after{content:"";position:absolute;border:1px solid rgba(255,255,255,.3);border-radius:50%}
 header::before{width:340px;height:340px;top:-190px;right:-130px}
 header::after{width:220px;height:220px;bottom:-150px;left:-90px}
-.avatar{position:relative;width:104px;height:104px;margin:0 auto 18px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;background:var(--navy-2);font-family:'Sora',sans-serif;font-weight:600;font-size:36px;letter-spacing:1px;color:var(--gold)}
+.avatar{position:relative;display:block;width:128px;height:128px;margin:0 auto 18px;border-radius:50%;border:3px solid var(--gold);object-fit:cover;object-position:50% 20%;background:var(--navy-2);box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}
 .eyebrow{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
 h1{margin:6px 0 8px;font-family:'Sora',sans-serif;font-weight:700;font-size:34px;line-height:1.1;letter-spacing:-.5px}
 .role{margin:0;font-size:16px;font-weight:500;color:#FFFFFF}
@@ -70,7 +70,7 @@ footer strong{display:block;font-family:'Sora',sans-serif;color:var(--gold);font
 <div class="wrap">
 <main class="card">
 <header>
-  <div class="avatar" role="img" aria-label="Emanuel Ramos">ER</div>
+  <img class="avatar" src="foto.jpg" alt="Fotografia de Emanuel Ramos" width="128" height="128">
   <div class="eyebrow">Consultor</div>
   <h1>Emanuel Ramos</h1>
   <p class="role">Liderança, Família, Ética, Democracia, Educação, Políticas Públicas e Desenvolvimento</p>
